@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Penjanaan One Page Report (OPR) Sekolah",
+  "description": "Aplikasi penjanaan One Page Report (OPR) pantas dan profesional untuk sekolah dengan sokongan pelbagai template latar belakang, muat naik gambar galeri, penjanaan kod QR, dan eksport ke PDF serta PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
